@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ✏️ 改這裡：分頁標題 -->
+  <title>Grace｜個人主頁</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== 頂部：名字與一句話介紹 ===== -->
+  <header class="hero">
+    <div class="hero-inner">
+      <!-- ✏️ 改這裡：印章裡的字（建議 1–2 個字）。想換成照片，把下面這行換成 <img class="stamp photo" src="photo.jpg" alt="大頭照"> -->
+      <div class="stamp">G</div>
+
+      <div class="hero-text">
+        <!-- ✏️ 改這裡：你的名字 -->
+        <h1 class="name">Grace</h1>
+        <!-- ✏️ 改這裡：一句話介紹 -->
+        <p class="tagline">東海大學 EMBA 行政｜用 AI 讓學務行政更聰明、也更有人味</p>
+
+        <ul class="contact">
+          <!-- ✏️ 改這裡：Email（請用願意公開的那一個） -->
+          <li><a href="mailto:your-email@example.com">your-email@example.com</a></li>
+          <!-- ✏️ 改這裡：GitHub 連結 -->
+          <li><a href="https://github.com/grace42432-cmd" target="_blank">github.com/grace42432-cmd</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== 關於我 ===== -->
+    <section>
+      <h2>關於我</h2>
+      <!-- ✏️ 改這裡：關於我 -->
+      <p>
+        我在東海大學 EMBA 擔任行政工作，每學期協助上百位學員試算畢業門檻、提供選課建議。
+        課程每年調整、必修選修與模組課程交錯，人工核對既費時又容易出錯，
+        因此我開始學習 AI 提示工程，希望把每天的行政經驗，變成學員、老師和辦公室都能直接使用的工具。
+      </p>
+      <p>
+        我相信 AI 能讓行政更有效率，但對學員的關心與溫度，仍然需要人來把關。
+      </p>
+    </section>
+
+    <!-- ===== 經歷 ===== -->
+    <section>
+      <h2>經歷</h2>
+
+      <!-- 想多加一筆經歷：複製一整段 <div class="entry"> … </div>，貼在下面再改內容 -->
+      <div class="entry">
+        <div class="entry-head">
+          <!-- ✏️ 改這裡：職稱與單位 -->
+          <h3>EMBA 行政人員｜東海大學</h3>
+          <!-- ✏️ 改這裡：期間 -->
+          <span class="date">20XX – 至今</span>
+        </div>
+        <ul>
+          <li>每學期協助上百位學員檢核畢業學分與修業條件，提供選課建議</li>
+          <li>負責課程安排、企業參訪、專題演講等活動行政與通知</li>
+          <li>導入 ChatGPT 等 AI 工具協助撰寫邀請信與活動公告</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 學歷 / 進修 ===== -->
+    <section>
+      <h2>學歷與進修</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <!-- ✏️ 改這裡：課程或學校 -->
+          <h3>AI 提示工程（5744）</h3>
+          <span class="date">2026</span>
+        </div>
+        <p>學習提示設計、LLM 應用與研究論文閱讀，並以自身行政工作作為期末專題。</p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <!-- ✏️ 改這裡：最高學歷 -->
+          <h3>○○大學 ○○學系</h3>
+          <span class="date">20XX – 20XX</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 作品 ===== -->
+    <section>
+      <h2>作品</h2>
+
+      <div class="cards">
+        <article class="card">
+          <span class="tag">期末專題</span>
+          <h3>AI 智慧畢業學分檢核與選課輔助系統</h3>
+          <p>
+            以東海 EMBA 行政實務為例，自動檢核先修學分、必選修類別、總學分與修業年限，
+            讓辦公室、學員與指導教授都能直接查詢修課進度。
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">個人文獻報告</span>
+          <h3>Your Students Don't Use LLMs Like You Wish They Did</h3>
+          <p>
+            ACL 2026 論文導讀，從學生實際使用 AI 的方式出發，
+            思考 EMBA 心得報告、論文與作業設計該如何因應。
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">小組報告</span>
+          <h3>Cooperate or Collapse：AI 代理人與公地悲劇</h3>
+          <p>
+            介紹多個 AI 代理人如何合作管理共享資源，並以捕魚模擬遊戲帶同學實際體驗。
+          </p>
+          <!-- ✏️ 改這裡：如果有作品連結，貼在 href 裡；沒有就刪掉這一行 -->
+          <a class="card-link" href="https://thu-ai-fishing.ai.studio" target="_blank">開啟 Fishing Lab →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 技能 ===== -->
+    <section>
+      <h2>技能</h2>
+      <!-- ✏️ 改這裡：技能，一個 <li> 一項 -->
+      <ul class="skills">
+        <li>學務與課務行政</li>
+        <li>畢業門檻檢核</li>
+        <li>活動企劃與聯繫</li>
+        <li>AI 提示工程</li>
+        <li>ChatGPT / Claude</li>
+        <li>GitHub Pages</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <!-- ✏️ 改這裡：最後更新日期 -->
+    <p>最後更新：2026 年 12 月</p>
+  </footer>
+
+</body>
+</html>
